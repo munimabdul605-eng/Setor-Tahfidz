@@ -65,12 +65,6 @@ export default function App() {
     saveAppSettings(updated);
   };
 
-  const handleSaveOnboarding = (partial: Partial<AppSettings>) => {
-    const next = { ...settings, ...partial };
-    setSettings(next);
-    saveAppSettings(next);
-  };
-
   const handleSaveSetoran = (newRecord: Omit<Setoran, 'id_setoran' | 'created_at'>) => {
     const item: Setoran = {
       ...newRecord,
@@ -152,27 +146,22 @@ export default function App() {
 
   if (isLoading) {
     return (
-      <div className="min-h-screen bg-[#0F294A] flex items-center justify-center text-white">
-        <div className="flex flex-col items-center gap-3">
-          <MushafLogo size={64} />
-          <p className="text-sm font-medium text-slate-300">Memuat data lokal...</p>
+      <div className="min-h-screen bg-[#000000] flex items-center justify-center text-white">
+        <div className="flex flex-col items-center gap-4">
+          <img
+            src="./logo-setortahfiz.png"
+            alt="Logo SetorTahfiz"
+            className="w-28 h-28 object-contain"
+          />
+          <p className="text-xs font-medium text-slate-400">Memuat data lokal...</p>
         </div>
       </div>
     );
   }
 
-  if (showSplash) {
-    return (
-      <SplashScreen
-        settings={settings}
-        onEnter={() => setShowSplash(false)}
-        onSaveOnboarding={handleSaveOnboarding}
-      />
-    );
-  }
-
   return (
     <div className="min-h-screen bg-[#F3F6FA] text-[#0F294A] flex flex-col">
+      {showSplash && <SplashScreen onEnter={() => setShowSplash(false)} />}
       {/* Top App Bar (Clean 3-Zone Contract) */}
       <header className="no-print sticky top-0 z-30 h-14 bg-white/90 backdrop-blur-md border-b border-slate-200/80">
         <div className="max-w-6xl mx-auto h-full px-4 sm:px-6 flex items-center justify-between gap-8">

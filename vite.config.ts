@@ -13,14 +13,14 @@ export default defineConfig(() => {
       tailwindcss(),
       VitePWA({
         registerType: 'autoUpdate',
-        includeAssets: ['icon.svg', 'apple-touch-icon.png', 'pwa-192x192.png', 'pwa-512x512.png', 'pwa-maskable-512x512.png'],
+        includeAssets: ['icon.svg', 'logo-setortahfiz.png', 'apple-touch-icon.png', 'pwa-192x192.png', 'pwa-512x512.png', 'pwa-maskable-512x512.png'],
         manifest: {
           id: './',
           name: 'SetorTahfiz — Asisten Guru Tahfiz',
           short_name: 'SetorTahfiz',
           description: 'Catat setoran sekali tap, murajaah tak terlewat. Aplikasi 100% offline untuk Guru Tahfiz SDIT.',
           theme_color: '#0F294A',
-          background_color: '#0F294A',
+          background_color: '#000000',
           display: 'standalone',
           orientation: 'portrait-primary',
           start_url: './',
