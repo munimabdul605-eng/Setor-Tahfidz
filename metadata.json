@@ -1,0 +1,6 @@
+{
+  "name": "SetorTahfiz",
+  "description": "Catat setoran sekali tap, murajaah tak terlewat. Asisten pencatatan setoran hafalan dan penjadwalan murajaah 100% offline untuk Guru Tahfiz SDIT.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}

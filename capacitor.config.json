@@ -1,0 +1,8 @@
+{
+  "appId": "id.setortahfiz.app",
+  "appName": "SetorTahfiz",
+  "webDir": "dist",
+  "android": {
+    "allowMixedContent": false
+  }
+}

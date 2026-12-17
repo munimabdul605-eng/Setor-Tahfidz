@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Web build outputs
+build/
+dist/
+dist-singlefile/
+coverage/
+
+# Android local build artifacts (tetap commit folder android/ dan konfigurasinya)
+android/.gradle/
+android/app/build/
+android/build/
+android/local.properties
+android/.idea/
+*.iml
+
+# Logs & OS files
+.DS_Store
+Thumbs.db
+*.log
+
+# Environment secrets
+.env
+.env.*
